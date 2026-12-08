@@ -1,0 +1,28 @@
+---
+pagetitle: "Aprendizagem por Reforço"
+---
+
+::: {.rtx-hero}
+[Controle baseado em dados]{.rtx-eyebrow}
+
+# Aprendizagem por Reforço {.unnumbered .unlisted}
+
+Aprendizagem por reforço para controle: MDPs, Bellman, Q-learning × LQR.
+
+[Prof. Dr. Raphael Teixeira · UFPA, Campus de Tucuruí]{.rtx-meta}
+
+::: {.rtx-acoes}
+[GitHub](https://github.com/raphateixeira/RL){.rtx-btn} [Panorama do controle baseado em dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/){.rtx-btn}
+:::
+:::
+
+**Nota**
+
+* [Aprendizagem por Reforço](Notas/RLNota.qmd) — Reinforcement Learning para Controle.
+
+**Apresentações**
+
+* [Aprendizagem por Reforço](Notas/RL01Introducao.qmd)
+* [Q-Learning vs. LQR](Notas/RL02QLearningControle.qmd)
+
+**Outros métodos:** [DeePC](https://raphateixeira.github.io/DeePC/) · [Koopman](https://raphateixeira.github.io/Koopman/) · [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) · [SINDy](https://raphateixeira.github.io/SINDy/).
