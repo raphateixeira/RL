@@ -38,8 +38,8 @@ website:
           - text: "SINDy"
             href: https://raphateixeira.github.io/SINDy/
           - text: "---"
-          - text: "Panorama"
-            href: https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/
+          - text: "Índice dos métodos"
+            href: https://raphateixeira.github.io/Notas/#controle-dados
       - icon: github
         href: https://github.com/raphateixeira/RL
         aria-label: Repositório no GitHub
